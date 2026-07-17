@@ -6,6 +6,12 @@ This project is a Python-based conceptual aircraft sizing and trade study tool. 
 
 The tool also checks each design against mission requirements, identifies feasible configurations, compares optimized design choices, and validates the stall speed model against the Cessna 172S as a reference case.
 
+## Project Status
+
+The current version includes the core aircraft sizing trade study, feasibility analysis, optimization, validation, saved plots, and documentation.
+
+Planned updates include mission range/endurance constraints and an interactive Streamlit app.
+
 ## Motivation
 
 The goal of this project is to apply theoretical aircraft performance in a practical Python-based trade study. The project focuses on evaluating design choices, checking mission requirements, identifying feasible configurations, and documenting the assumptions and limitations behind the analysis.
