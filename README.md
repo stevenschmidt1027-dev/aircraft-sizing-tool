@@ -8,9 +8,9 @@ The tool also checks each design against mission requirements, identifies feasib
 
 ## Project Status
 
-The current version includes the core aircraft sizing trade study, feasibility analysis, optimization, validation, saved plots, and documentation.
+The current version includes the core aircraft sizing trade study, feasibility analysis, optimization, validation, mission range/endurance constraints, saved plots, and documentation.
 
-Planned updates include mission range/endurance constraints and an interactive Streamlit app.
+Planned updates include development of an interactive Streamlit app to increase ease of use.
 
 ## Motivation
 
