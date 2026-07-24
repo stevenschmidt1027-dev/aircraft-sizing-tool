@@ -253,18 +253,6 @@ plt.savefig(plots_folder / "v2_mission_power_required_vs_aspect_ratio_fixed_case
 plt.close()
 
 plt.figure()
-plt.scatter(df['Power Required (kW)'], df['Required Battery Mass Fraction'])
-plt.axhline(y=max_battery_mass_fraction, linestyle='--', label='Max Battery Fraction')
-plt.xlabel('Power Required (kW)')
-plt.ylabel('Required Battery Mass Fraction')
-plt.title('Required Battery Fraction vs Power Required')
-plt.legend()
-plt.grid(True)
-plt.tight_layout()
-plt.savefig(plots_folder / "v2_mission_battery_fraction_vs_power_required.png", dpi=300)
-plt.close()
-
-plt.figure()
 plt.scatter(df['Power Required (kW)'], df['Range at Max Battery (km)'])
 plt.axhline(y=required_range_km, linestyle='--', label='Required Range')
 plt.xlabel('Power Required (kW)')
@@ -276,6 +264,34 @@ plt.tight_layout()
 plt.savefig(plots_folder / "v2_mission_range_vs_power_required.png", dpi=300)
 plt.close()
 
+plt.figure()
+
+plt.scatter(
+    infeasible_cases['Power Required (kW)'],
+    infeasible_cases['Required Battery Mass Fraction'],
+    label='Infeasible'
+)
+
+plt.scatter(
+    feasible_cases['Power Required (kW)'],
+    feasible_cases['Required Battery Mass Fraction'],
+    label='Feasible'
+)
+
+plt.axhline(
+    y=max_battery_mass_fraction,
+    linestyle='--',
+    label='Max Battery Fraction'
+)
+
+plt.xlabel('Power Required (kW)')
+plt.ylabel('Required Battery Mass Fraction')
+plt.title('Mission Feasibility: Battery Fraction vs Power Required')
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
+plt.savefig(plots_folder / "v2_mission_feasibility_battery_fraction_vs_power.png", dpi=300)
+plt.close()
 
 constraint_names = [
     "Stall",
