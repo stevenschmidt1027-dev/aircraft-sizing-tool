@@ -10,17 +10,19 @@ The tool also checks each design against mission requirements, identifies feasib
 
 The current version includes the core aircraft sizing trade study, feasibility analysis, optimization, validation, saved plots, and documentation.
 
-Planned updates include mission range/endurance constraints and an interactive Streamlit app.
+This project is planned to be later updated to support projects in my senior design class (Air Vehicle Design). Future changes may be adjusting the mission requirements, adding more design assumptions, and creating new trade study plots if neccessary.
+
+For now, the project is intended to stay focused as a Python-based aircraft sizing and mission trade study tool.
 
 ## Motivation
 
 The goal of this project is to apply theoretical aircraft performance in a practical Python-based trade study. The project focuses on evaluating design choices, checking mission requirements, identifying feasible configurations, and documenting the assumptions and limitations behind the analysis.
 
-This project was also used to build practical Python skills using NumPy, Pandas, Matplotlib, and file organization for a GitHub-ready engineering project.
+This project was also used to build Python skills using NumPy, Pandas, Matplotlib, and file organization for a GitHub-ready engineering project.
 
 ## Version 2.0 Mission Constraints
 
-Version 2.0 expands the original aircraft sizing trade study by adding mission-level energy constraints. The model estimates mission time, required energy, required battery mass, required battery mass fraction, endurance capability, and range capability for each design.
+Version 2.0 expands the original aircraft sizing trade study by adding energy constraints. The model estimates mission time, required energy, required battery mass, required battery mass fraction, endurance capability, and range capability for each design.
 
 A design is now considered feasible only if it meets stall speed, power required, range, endurance, and battery mass fraction constraints.
 
