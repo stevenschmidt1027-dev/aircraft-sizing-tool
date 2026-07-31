@@ -8,7 +8,7 @@ The tool also checks each design against mission requirements, identifies feasib
 
 ## Project Status
 
-The current version includes the core aircraft sizing trade study, feasibility analysis, optimization, validation, saved plots, and documentation.
+The current version includes the core aircraft sizing trade study, feasibility analysis, optimization, validation, mission range/endurance constraints, saved plots, and documentation.
 
 This project is planned to be later updated to support projects in my senior design class (Air Vehicle Design). Future changes may be adjusting the mission requirements, adding more design assumptions, and creating new trade study plots if neccessary.
 
